@@ -88,7 +88,10 @@
         the Application's Settings or in your device settings. On iPhone, the Application starts them quietly, without
         asking: they go to your notification list without sound or banner, and Settings offers "Allow alerts" if you
         want full notifications. On Android 13 and newer, your phone asks you once whether to allow notifications.
-        Reminders are scheduled on your device and are not sent from the Service Provider's servers.</p><br>
+        To deliver the reminders, the Application stores a notification address for your phone, linked to your account,
+        and shares it with Firebase Cloud Messaging (a Google service), which delivers them (through Apple's push
+        service on iPhone). It is used only to send you the reminders, and it is deleted when you sign out or delete your
+        account.</p><br>
     <p>The Service Provider may use the information you provided to contact you from time to time to provide you with
         important information, required notices and marketing promotions.</p><br>
     <p>For a better experience, while using the Application, the Service Provider may require you to provide us with
@@ -103,6 +106,8 @@
             stores").</li>
         <li><strong>Google Gemini</strong> reads scanned bills and understands voice quick add (see "Use of Artificial
             Intelligence").</li>
+        <li><strong>Google Firebase Cloud Messaging</strong> delivers the reminder notifications to your phone (see
+            "Permissions").</li>
         <li><strong>Sentry</strong> receives crash and error reports, which include technical details about your device
             and the Application, and an internal account identifier (not your name, email or phone number), so problems
             can be found and fixed.</li>
