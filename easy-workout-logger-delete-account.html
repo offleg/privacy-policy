@@ -16,7 +16,7 @@
       <body>
           <strong>Delete Your Account and Data</strong>
     <p>This page explains how to delete your account for the Easy Workout Logger app (hereby referred to as
-        "Application"), created by Offleg (hereby referred to as "Service Provider"), and what happens to your
+        "Application"), created by OffLeg (hereby referred to as "Service Provider"), and what happens to your
         data when you do.</p><br>
           <strong>How to delete your account</strong>
     <p>You can request deletion of your account directly from within the Application:</p>
@@ -30,26 +30,31 @@
         <span>contact@offleg.com</span> from the email address or with the phone number associated with your
         account.</p><br>
     <strong>What happens when you delete your account</strong>
-          <p>When you delete your account:</p>
-          <ul>
-              <li>You are immediately signed out of the Application on all devices.</li>
-        <li>Your sign-in credentials (phone number, email address, and any linked Google account) are removed
-            from our authentication provider and can no longer be used to sign in to your account.</li>
-        <li>Your profile is immediately marked inactive in our database.</li>
-        <li>App data stored locally on your device is cleared.</li>
+    <p>When you delete your account:</p>
+    <ul>
+        <li>Your sign-in is removed from our sign-in service (Firebase Authentication), so your phone number, email
+            address, Google account or Apple ID can no longer be used to sign in to that account.</li>
+        <li>You are signed out of the Application on the phone you used, and the app data stored on that phone is
+            cleared.</li>
+        <li>Your account record is marked as deleted, and your workout history is no longer shown to you.</li>
     </ul>
     <p></p><br>
-    <strong>Data retained after account deletion</strong>
-    <p>Your workout and exercise history is retained in deactivated form after your account is deleted, so that
-        it is not accessible to you or shown in the Application, but is not immediately and automatically
-        erased from our systems. If you would like this retained history permanently and completely erased,
-        please email <span>contact@offleg.com</span> and the Service Provider will erase it within a reasonable
-        time.</p><br>
+    <strong>Data kept after account deletion</strong>
+    <p>Deleting your account in the Application does not erase everything. These are kept, marked as deleted:</p>
+    <ul>
+        <li>your account record: account ID, the phone number or email address you signed in with, your workout count
+            and the date of your last workout;</li>
+        <li>your workout and exercise history.</li>
+    </ul>
+    <p>They are kept until you ask for them to be erased. To have them permanently erased, email
+        <span>contact@offleg.com</span> from the email address, or mentioning the phone number, linked to your account.
+        The Service Provider will erase them within a reasonable time.</p>
+    <p>Error reports sent to Firebase Crashlytics are deleted automatically after 90 days.</p><br>
     <strong>Contact Us</strong>
     <p>If you have any questions about account or data deletion, please contact the Service Provider via email
         at contact@offleg.com.</p>
     <hr>
-    <p>This page is effective as of 2026-09-15</p>
+    <p>This page is effective as of 2026-12-20</p>
 </body>
 
 </html>

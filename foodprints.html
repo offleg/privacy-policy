@@ -32,10 +32,13 @@
     <p><strong>What the Application stores.</strong> To keep your food memories safe and available on every device
         you sign in on, the Application stores what you enter: your meals, dishes, restaurant names and locations you
         type, ratings, notes, tags, prices, the dish photos you add, and the name, city and profile picture you choose to
-        add to your profile. If you answer one of the Application's short in-app questions (for example "What would
+        add to your profile. For each meal it also stores where you ate (a restaurant, home or somewhere else), the
+        place name you type for a meal eaten somewhere else, and who made a meal eaten at home. If you answer one of the Application's short in-app questions (for example "What would
         make you use Foodprints more often?"), your answer and anything you type with it are stored too. This
         information is kept on your device and on the Service Provider's servers (hosted by Supabase), linked to your
-        account. Dish photos and profile pictures are stored privately and are not public.</p><br>
+        account. Dish photos and profile pictures are stored privately and are not public.</p>
+    <p>When the Application shows you its first-meal prompt, it records what happened (for example that the prompt
+        was shown, or that you tapped save, scan a bill or dismiss), linked to your account.</p><br>
     <p><strong>From your photos.</strong> If you choose photos with "From your photos", the Application reads only the
         date each photo was taken, on your device, to remind you when you ate. It never keeps or sends where a photo was
         taken: it keeps a smaller copy of each photo with all such hidden details removed. The copies stay on your device
@@ -47,7 +50,7 @@
     <ul>
         <li><strong>What the people you invite see:</strong> your first and last name from your profile, and for each
             shared dish its name, rating, whether it is a favourite or you would order it again, the restaurant name,
-            the date and its photos. Your notes are shown only if you switch them on for that share. Prices, bill
+            the date and its photos. Your notes, and who made a meal eaten at home, are shown only if you switch notes on for that share. Prices, bill
             photos and restaurant locations are never shown. If both names on your profile are blank, your email
             address or phone number is shown in place of a name.</li>
         <li><strong>What you see:</strong> the names of the people who joined your share, shown the same way.</li>
@@ -121,7 +124,10 @@
         advertising for the Application. Through it, Meta is informed when the Application is installed, when it is
         opened, and once, the first time a meal is saved. That milestone event carries no details of what was saved: no
         dish names, restaurant names, photos, notes or ratings are sent to Meta at any point. For this measurement, Meta
-        may process device and advertising identifiers. Meta's handling of that information is governed by its own
+        may process device and advertising identifiers. On Android, the Meta SDK adds these permissions to the
+        Application: the advertising ID (AD_ID), Android's advertising services (ACCESS_ADSERVICES_AD_ID,
+        ACCESS_ADSERVICES_ATTRIBUTION, ACCESS_ADSERVICES_CUSTOM_AUDIENCE and ACCESS_ADSERVICES_TOPICS) and Google Play's
+        install referrer service. The Application switches off advertising ID collection on iOS only. Meta's handling of that information is governed by its own
         privacy policy, available at <a href="https://www.facebook.com/privacy/policy/">
         https://www.facebook.com/privacy/policy/</a>. On iOS, the Application does not ask for permission to track you
         across other companies' apps and websites, and does not do so.</p><br>
@@ -136,7 +142,8 @@
     </ul>
     <p></p><br><strong>Staff Access</strong>
     <p>A small number of Service Provider staff can view an account's details (such as email address or phone number,
-        name, city, sign-in method and join date), its meals, dishes, photos and profile picture, and its crash reports.
+        name, city, sign-in method and join date), its meals, dishes, photos and profile picture, its crash reports, and its answers to the Application's
+        in-app questions, shown with the account's email address or phone number and name.
         They do so only to provide support, to keep the Application safe, and to remove photos that break the rules
         (for example offensive or illegal images). Staff can delete such a photo; they cannot change your meals or
         other information. Every time staff view a person's information or delete a photo, it is recorded in an audit
@@ -174,7 +181,7 @@
     <p>This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any
         changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this
         Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.</p><br>
-    <p>This privacy policy is effective as of 2026-10-09</p><br><strong>Your Consent</strong>
+    <p>This privacy policy is effective as of 2026-12-20</p><br><strong>Your Consent</strong>
     <p>By using the Application, you are consenting to the processing of your information as set forth in this Privacy
         Policy now and as amended by us.</p><br><strong>Contact Us</strong>
     <p>If you have any questions regarding privacy while using the Application, or have questions about the practices,
