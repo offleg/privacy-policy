@@ -36,16 +36,39 @@
         place name you type for a meal eaten somewhere else, and who made a meal eaten at home. If you answer one of the Application's short in-app questions (for example "What would
         make you use Foodprints more often?"), your answer and anything you type with it are stored too. This
         information is kept on your device and on the Service Provider's servers (hosted by Supabase), linked to your
-        account. Dish photos and profile pictures are stored privately and are not public.</p>
+        account. Dish photos and profile pictures are stored privately and are not public. Reviews of restaurant dishes
+        can be public: see "Public dish reviews".</p>
     <p>When the Application shows you its first-meal prompt, it records what happened (for example that the prompt
         was shown, or that you tapped save, scan a bill or dismiss), linked to your account.</p><br>
     <p><strong>From your photos.</strong> If you choose photos with "From your photos", the Application reads only the
         date each photo was taken, on your device, to remind you when you ate. It never keeps or sends where a photo was
         taken: it keeps a smaller copy of each photo with all such hidden details removed. The copies stay on your device
         until you save one as a dish (it is then stored like any other dish photo) or remove it.</p><br>
+    <p><strong>Public dish reviews.</strong> From version 2.6.0, when you save a dish you ate in a restaurant, your
+        review of it is public unless you switch on "Keep this review private" for that dish. Before your first public
+        review, the Application asks you to choose a nickname and accept the
+        <a href="https://privacypolicy.offleg.com/foodprints-review-rules">posting rules</a>, or to keep all your
+        reviews private.</p>
+    <ul>
+        <li><strong>What other Foodprints users can see:</strong> your nickname, the city you type for your reviews (if
+            any), the dish, the restaurant, your stars, whether you would order it again, the public comment you write
+            (if any), and the month.</li>
+        <li><strong>What is never public:</strong> your real name, email address, phone number, private notes, photos,
+            prices, bills and the exact date. Meals at home or anywhere other than a restaurant are never public, and
+            neither is anything you saved before you agreed to post.</li>
+        <li><strong>You stay in control.</strong> You can make a review private, delete it, or hide all your reviews at
+            once in Settings, and other people stop seeing it straight away. The Application cannot stop someone from
+            taking a screenshot before that.</li>
+        <li><strong>Reports and blocking.</strong> Anyone can report a review or block the person who wrote it. The
+            Service Provider stores who reported what and why, and who blocked whom, and never tells the other
+            person.</li>
+        <li><strong>Checks.</strong> A review can be held back automatically if it contains certain words, is reported
+            by several people, or if many are posted in one day. Staff can approve or hide a review, or stop someone
+            from posting.</li>
+    </ul><br>
     <p><strong>Sharing your food memories.</strong> You can choose to let other Foodprints users see some of your food
         memories: all of them, your favourites, or dishes you pick. Nothing is shared unless you create a share and send
-        its private link (or the 8-character code in it), and nothing is ever made public. Each link works for up to 5
+        its private link (or the 8-character code in it), and sharing never makes anything public. Each link works for up to 5
         people and for 7 days.</p>
     <ul>
         <li><strong>What the people you invite see:</strong> your first and last name from your profile, and for each
@@ -68,16 +91,17 @@
         <li>The invitation page a link opens (offleg.com/foodprints/join) shows no names, sends nothing to the Service
             Provider and uses no tracking.</li>
     </ul><br>
-    <p><strong>Use of Artificial Intelligence (AI).</strong> Two optional features use Google's Gemini AI, through the
-        Service Provider's own servers:</p>
+    <p><strong>Use of Artificial Intelligence (AI).</strong> Two optional features use Google's Gemini AI:</p>
     <ul>
-        <li><strong>Bill scanning:</strong> when you scan a restaurant bill, the photo of the bill is sent to Google
-            Gemini to read the dish names, prices and restaurant. The Service Provider does not keep the bill photo after
+        <li><strong>Bill scanning:</strong> when you scan a restaurant bill, the photo of the bill is sent through the
+            Service Provider's servers to Google Gemini to read the dish names, prices and restaurant. The Service Provider does not keep the bill photo after
             it has been read.</li>
-        <li><strong>Voice quick add:</strong> your phone's built-in speech recognition (provided by Apple or Google)
-            turns what you say into text. Before that text is sent to Google Gemini to understand which dishes you
-            mentioned, the Application removes phone numbers, email addresses, card numbers and Aadhaar numbers from it.
-            Your voice recording itself is not sent to the Service Provider.</li>
+        <li><strong>Voice quick add:</strong> from version 2.6.0, when you tap to speak, the sound from your microphone is sent straight
+            to Google Gemini while you speak (at most 30 seconds at a time), which turns it into text. If that is not
+            available, and in older versions, your phone's built-in speech recognition (provided by Apple or Google) does it instead. The text
+            is then sent to Google Gemini to understand which dishes you mentioned; before that, the Application removes
+            phone numbers, email addresses, card numbers and Aadhaar numbers from it. The Service Provider does not
+            receive or keep a recording of your voice.</li>
     </ul>
     <p>Google processes this information under its own terms and privacy policy, available at <a
             href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. These features are used
@@ -107,8 +131,8 @@
     <ul>
         <li><strong>Supabase</strong> stores your account and the information you enter (see "What the Application
             stores").</li>
-        <li><strong>Google Gemini</strong> reads scanned bills and understands voice quick add (see "Use of Artificial
-            Intelligence").</li>
+        <li><strong>Google Gemini</strong> reads scanned bills, and writes down and understands voice quick add (see "Use
+            of Artificial Intelligence"). Google may process this outside India.</li>
         <li><strong>Google Firebase Cloud Messaging</strong> delivers the reminder notifications to your phone (see
             "Permissions").</li>
         <li><strong>Sentry</strong> receives crash and error reports, which include technical details about your device
@@ -118,8 +142,8 @@
             Phone sign-in codes are sent by text message through <strong>Twilio</strong>, which receives your phone
             number and the text message with your code.</li>
     </ul>
-    <p>Your food memories are shown to other Foodprints users only when you share them yourself (see "Sharing your
-        food memories"). The Service Provider may also share your information with third parties in the other ways
+    <p>Your food memories are shown to other Foodprints users only as described in "Public dish reviews" and "Sharing
+        your food memories". The Service Provider may also share your information with third parties in the other ways
         described in this privacy statement. The Service Provider does not sell your information.</p><!----><br>
     <p>The Application includes the Meta (Facebook) SDK, which the Service Provider uses to measure the results of
         advertising for the Application. Through it, Meta is informed when the Application is installed, when it is
@@ -143,11 +167,12 @@
     </ul>
     <p></p><br><strong>Staff Access</strong>
     <p>A small number of Service Provider staff can view an account's details (such as email address or phone number,
-        name, city, sign-in method and join date), its meals, dishes, photos and profile picture, its crash reports, and its answers to the Application's
-        in-app questions, shown with the account's email address or phone number and name.
+        name, city, sign-in method and join date), its meals, dishes, photos and profile picture, its public reviews and the reports about them, its crash
+        reports, and its answers to the Application's in-app questions, shown with the account's email address or phone number and name.
         They do so only to provide support, to keep the Application safe, and to remove photos that break the rules
-        (for example offensive or illegal images). Staff can delete such a photo; they cannot change your meals or
-        other information. Every time staff view a person's information or delete a photo, it is recorded in an audit
+        (for example offensive or illegal images). Staff can delete such a photo, hide a public review, or stop
+        someone from posting reviews; they cannot change your meals or other information. Every time staff view a
+        person's information, delete a photo or decide about a review, it is recorded in an audit
         log that cannot be edited. Staff access requires a two-step sign-in (an account and a one-time code).</p><br>
     <strong>Opt-Out Rights</strong>
     <p>You can stop all collection of information by the Application easily by uninstalling it. You may use the standard
@@ -156,7 +181,7 @@
     <p>The Service Provider will retain User Provided data for as long as you have an account. You can delete your
         account at any time from the Application (Settings, then Delete account): this permanently deletes your account
         together with your meals, dishes, restaurants, notes, photos and profile from the Service Provider's servers and
-        from that device. It also deletes your shares and their links, and removes you from other people's shares. You
+        from that device. It also deletes your public reviews and nickname, your shares and their links, and removes you from other people's shares. You
         can also ask for your data to be deleted by contacting contact@offleg.com, and the Service
         Provider will respond in a reasonable time. Crash reports are kept by Sentry for a limited period under its own
         retention rules.</p>
@@ -182,7 +207,7 @@
     <p>This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any
         changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this
         Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.</p><br>
-    <p>This privacy policy is effective as of 2026-12-20</p><br><strong>Your Consent</strong>
+    <p>This privacy policy is effective as of 2026-12-27</p><br><strong>Your Consent</strong>
     <p>By using the Application, you are consenting to the processing of your information as set forth in this Privacy
         Policy now and as amended by us.</p><br><strong>Contact Us</strong>
     <p>If you have any questions regarding privacy while using the Application, or have questions about the practices,
